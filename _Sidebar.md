@@ -3,3 +3,7 @@
 * [Overlays.cfg](https://github.com/AMPW-german/CustomOverlay/wiki/Overlays.cfg)
   * [text nodes](https://github.com/AMPW-german/CustomOverlay/wiki/text-nodes)
   * [circlegauge nodes](https://github.com/AMPW-german/CustomOverlay/wiki/circlegauge-nodes)
+  * [bargauge nodes](https://github.com/AMPW-german/CustomOverlay/wiki/bargauge-nodes)
+  * [circlesymetrie nodes](https://github.com/AMPW-german/CustomOverlay/wiki/circlesymetrie-nodes)
+  * [circle nodes](https://github.com/AMPW-german/CustomOverlay/wiki/circle-nodes)
+  * [rectangle nodes](https://github.com/AMPW-german/CustomOverlay/wiki/rectangle-nodes)
