@@ -12,7 +12,7 @@ the fontsize is a floating point number, e.g. 12.5 is a valid value
 The following modes are available:
 * none: Only the value of the text variable will be displayed
 * resource: A resource will be displayed
-  * the "resourceType" variable is requiered and must be set to the config name of the resource (not the display name)
+  * the "resourceType" variable is required and must be set to the config name of the resource (not the display name)
 * flightdata: One of the available flightdata informations will be displayed
   * the "source" variable must be set to a compatible type
 
