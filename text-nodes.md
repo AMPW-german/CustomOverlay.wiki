@@ -16,4 +16,4 @@ The following modes are available:
 Optional variables:
 * decimals: How many decimals should be displayed for the values, default is 0
 * multiplier: All of the resource and flightdata values for this instance will be multiplied with this value, default is 1.
-* * It is intended to convert e.g. the speed from m/s to km/h
+  * It is intended to convert e.g. the speed from m/s to km/h
