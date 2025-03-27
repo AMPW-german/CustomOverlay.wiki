@@ -1,4 +1,4 @@
-A text node must contain the following values:
+A text node must contain the following variables:
 * text
 * positionX
 * positionY
@@ -7,13 +7,13 @@ A text node must contain the following values:
 * mode
 
 The following modes are available:
-* none: Only the text value will be displayed
+* none: Only the value of the text variable will be displayed
 * resource: A resource will be displayed
-* * the "resourceType" value is requiered and must be set to the config name of the resource (not the display name)
+  * the "resourceType" variable is requiered and must be set to the config name of the resource (not the display name)
 * flightdata: One of the available flightdata informations will be displayed
-* * the "source" value must be set to a compatible type
+  * the "source" variable must be set to a compatible type
 
-Optional parameters:
+Optional variables:
 * decimals: How many decimals should be displayed for the values, default is 0
 * multiplier: All of the resource and flightdata values for this instance will be multiplied with this value, default is 1.
 * * It is intended to convert e.g. the speed from m/s to km/h
