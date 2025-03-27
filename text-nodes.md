@@ -6,6 +6,9 @@ A text node must contain the following variables:
 * fontsize
 * mode
 
+The position values are normalized values so they range from 0 to 1
+the fontsize is a floating point number, e.g. 12.5 is a valid value
+
 The following modes are available:
 * none: Only the value of the text variable will be displayed
 * resource: A resource will be displayed
