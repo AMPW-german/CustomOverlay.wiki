@@ -13,4 +13,6 @@ The following variables are required:
 * colorA
 * actionGroup: the actiongroup that is used to enable/disable the circles
 
+The position, size and color are normalized values so they range from 0 to 1
+
 The action group was ONLY tested for the stock action groups, not with the extended action groups mod. It may or may not work.
