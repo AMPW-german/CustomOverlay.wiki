@@ -10,6 +10,8 @@ The following variables are required:
 * startDegree
 * endDegree
 
+The position, size and color are normalized values so they range from 0 to 1
+
 the sizes are relativ to the Y-axis
 startDegree and endDegree are both from 0-360°
 startDegree must be smaller than endDegree
