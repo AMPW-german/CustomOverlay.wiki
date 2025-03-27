@@ -1,4 +1,4 @@
-The following parameters are required:
+The following variables are required:
 * unitname: gets added behind the value in the middle, e.g. m/s for flight speed
 * text: The text at the bottom of the gauge
 * mode
@@ -15,10 +15,10 @@ The position, size and color are normalized values so they range from 0 to 1
 
 Availabel modes:
 * resource: A resource will be displayed
-* * the "resourceType" value is requiered and must be set to the config name of the resource (not the display name)
+  * the "resourceType" variable is requiered and must be set to the config name of the resource (not the display name)
 * flightdata: One of the available flightdata informations will be displayed
-* * the "source" value must be set to a compatible type
-* * the "maximum" value must be set
+  * the "source" variable must be set to a compatible type
+  * the "maximum" variable must be set
 
 Optional parameters:
 * autoscale (only for flightdata): automatically increases the maximum if a value is above the current maximum
