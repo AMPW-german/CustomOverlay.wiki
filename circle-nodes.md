@@ -19,6 +19,8 @@ startDegree must be smaller than endDegree
 
 Optional parameters:
 * mode, default is none
+* multiplier: All of the resource and flightdata values for this instance will be multiplied with this value, default is 1.
+  * It is intended to convert e.g. the speed from m/s to km/h
 
 Availabel modes:
 * resource: A resource will be displayed
