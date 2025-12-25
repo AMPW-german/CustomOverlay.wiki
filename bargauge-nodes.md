@@ -31,3 +31,5 @@ Optional parameters:
 * autoscale (only for flightdata): automatically increases the maximum if a value is above the current maximum
 * multiplier: All of the resource and flightdata values for this instance will be multiplied with this value, default is 1.
   * It is intended to convert e.g. the speed from m/s to km/h
+
+Maximum of 40 per overlay.
