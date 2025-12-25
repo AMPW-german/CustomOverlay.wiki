@@ -28,3 +28,5 @@ Availabel modes:
 * flightdata: One of the available flightdata informations will be displayed
   * the "source" variable must be set to a compatible type
   * the "maximum" variable must be set
+
+Maximum of 100 per overlay (circlegauge has 2)
