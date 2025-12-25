@@ -7,3 +7,4 @@
   * [circlesymetrie nodes](https://github.com/AMPW-german/CustomOverlay/wiki/circlesymetrie-nodes)
   * [circle nodes](https://github.com/AMPW-german/CustomOverlay/wiki/circle-nodes)
   * [rectangle nodes](https://github.com/AMPW-german/CustomOverlay/wiki/rectangle-nodes)
+  * [picture nodes](https://github.com/AMPW-german/CustomOverlay/wiki/picture-nodes)
