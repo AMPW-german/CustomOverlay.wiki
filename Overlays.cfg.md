@@ -30,3 +30,4 @@ The following flightdatas are available:
 * timeToPEFormatted
 * missionTime
 * missionTimeFormatted
+* heading
